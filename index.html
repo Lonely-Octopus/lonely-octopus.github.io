@@ -18,28 +18,36 @@
       text-align: center;
     }
     main { padding: 2rem 0 4rem; }
-    img { width: clamp(8rem, 17vw, 11rem); height: auto; }
     h1 {
-      margin: 1.25rem 0 .85rem;
-      font-size: clamp(2rem, 11vw, 5rem);
-      line-height: 1.1;
-      letter-spacing: -.06em;
-      font-weight: 650;
+      margin: 1.25rem 0 1rem;
+      font-size: clamp(2rem, 9vw, 3.75rem);
+      line-height: 1.15;
+      letter-spacing: -.045em;
+      font-weight: 600;
     }
-    span { color: #8851ba; }
-    p {
-      margin: 0;
-      color: #69597e;
-      font-size: clamp(.95rem, 2vw, 1.125rem);
-      letter-spacing: .025em;
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      min-height: 44px;
+      color: #70379b;
+      font-weight: 500;
+      text-decoration: none;
+      text-underline-offset: .25em;
     }
+    a:hover, a:focus-visible { text-decoration: underline; }
   </style>
 </head>
 <body>
   <main>
-    <img src="octopus.svg" width="180" height="160" alt="">
-    <h1>Hello, world<span>.</span></h1>
-    <p>Lonely Octopus</p>
+    <img src="octopus.svg" width="56" height="56" alt="">
+    <h1>Lonely Octopus</h1>
+    <a href="https://lonelyoctopus.com/">
+      lonelyoctopus.com
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+        <path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+    </a>
   </main>
 </body>
 </html>
