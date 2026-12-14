@@ -24,4 +24,4 @@ Merging into `main` publishes the repository root automatically. Check the lates
 
 ## Updating the logo
 
-After changing `octopus.svg`, run `sh _tools/branding.sh` from the repository root with ImageMagick 7. The script defaults to Arial Bold on macOS. Set `FONT` to a bold font file on other systems. Review and commit `favicon.ico`, `apple-touch-icon.png`, and [social.png](social.png) alongside the SVG.
+After changing `octopus.svg`, run `sh _tools/branding.sh` from the repository root with ImageMagick 7 and either librsvg (`rsvg-convert`) or Node.js with `sharp`. The script defaults to Arial Bold on macOS. Set `FONT` to a bold font file on other systems. Review and commit `favicon.ico`, `apple-touch-icon.png`, and [social.png](social.png) alongside the SVG.
