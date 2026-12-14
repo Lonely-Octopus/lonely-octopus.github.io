@@ -7,9 +7,10 @@ This repository publishes [lonely-octopus.github.io](https://lonely-octopus.gith
 | File | Purpose |
 | --- | --- |
 | [index.html](index.html) | Homepage text and link in `<main>`, search and sharing metadata in `<head>` |
-| [site.css](site.css) | Layout, colors, and typography for both pages |
+| [site.css](site.css) | Layout, colors, and typography for the homepage and error page |
 | [octopus.svg](octopus.svg) | Logo and browser icon |
 | [404.html](404.html) | Page shown for missing URLs |
+| [treat/](treat/) | [Octopus Cove](https://lonely-octopus.github.io/treat/), a standalone 3D scene |
 
 ## Make a change
 
@@ -17,6 +18,10 @@ This repository publishes [lonely-octopus.github.io](https://lonely-octopus.gith
 - **Locally**, create a branch from the latest `main`. Open `index.html` in a browser and refresh after edits. No install or build is needed. Commit, push your branch, and open a pull request.
 
 Check narrow and wide screens, tab to the link, and verify its destination. Keep the homepage focused on the name, logo, and link. Keep the search and social descriptions in sync.
+
+### Previewing Octopus Cove
+
+Serve the repository root with a local HTTP server and open `/treat/`. The game uses JavaScript modules, so opening its HTML file directly won’t work. Edit `cove.js` for controls and placement, `reef.js` for scenery, and `friends.js` and `treasures.js` for models. Three.js and Fredoka ship with their licenses in `treat/vendor/`.
 
 ## Publish and verify
 
