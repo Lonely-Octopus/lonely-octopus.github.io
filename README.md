@@ -1,2 +1,27 @@
-# lonely-octopus.github.io
-Github pages website
+# Lonely Octopus
+
+This repository publishes [lonely-octopus.github.io](https://lonely-octopus.github.io/). The company website at [lonelyoctopus.com](https://lonelyoctopus.com/) is managed separately.
+
+## What to edit
+
+| File | Purpose |
+| --- | --- |
+| [index.html](index.html) | Homepage text and link in `<main>`, search and sharing metadata in `<head>` |
+| [site.css](site.css) | Layout, colors, and typography for both pages |
+| [octopus.svg](octopus.svg) | Logo and browser icon |
+| [404.html](404.html) | Page shown for missing URLs |
+
+## Make a change
+
+- **On GitHub**, open a file, select the pencil icon, then **Commit changes**. Choose a new branch and open a pull request against `main`.
+- **Locally**, create a branch from the latest `main`. Open `index.html` in a browser and refresh after edits. No install or build is needed. Commit, push your branch, and open a pull request.
+
+Check narrow and wide screens, tab to the link, and verify its destination. Keep the homepage focused on the name, logo, and link. Keep the search and social descriptions in sync.
+
+## Publish and verify
+
+Merging into `main` publishes the repository root automatically. Check the latest Pages run in [Actions](https://github.com/Lonely-Octopus/lonely-octopus.github.io/actions), then open the live site. [Publishing can take up to 10 minutes](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site). If a change breaks the site, revert the merged pull request and merge the revert.
+
+## Updating the logo
+
+After changing `octopus.svg`, run `sh _tools/branding.sh` from the repository root with ImageMagick 7. The script defaults to Arial Bold on macOS. Set `FONT` to a bold font file on other systems. Review and commit `favicon.ico`, `apple-touch-icon.png`, and [social.png](social.png) alongside the SVG.

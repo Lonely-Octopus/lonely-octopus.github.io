@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at 50% 42%, #fff 12%, #f5f1fc 100%);
+  color: #1b0b2e;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+main { padding: 2rem 1rem 4rem; }
+h1 {
+  margin: 1.25rem 0 1rem;
+  font-size: clamp(2rem, 9vw, 3.75rem);
+  line-height: 1.15;
+  letter-spacing: -.045em;
+  font-weight: 600;
+}
+a {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 44px;
+  color: #70379b;
+  font-weight: 500;
+  text-decoration: none;
+  text-underline-offset: .25em;
+}
+a:hover, a:focus-visible { text-decoration: underline; }
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
